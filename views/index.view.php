@@ -66,20 +66,20 @@
 
                         <div class="min-w-0 space-y-3">
                             <div>
-                                <a href="/livro.php?id=<?= $livro['id'] ?>" class="line-clamp-2 text-lg font-semibold text-stone-100 transition-colors duration-300 group-hover:text-lime-300 hover:underline">
-                                    <?= $livro['titulo'] ?>
+                                <a href="/livro?id=<?= $livro->id ?>" class="line-clamp-2 text-lg font-semibold text-stone-100 transition-colors duration-300 group-hover:text-lime-300 hover:underline">
+                                    <?= $livro->titulo ?>
                                 </a>
-                                <p class="mt-1 text-sm italic text-stone-400"><?= $livro['autor'] ?></p>
+                                <p class="mt-1 text-sm italic text-stone-400"><?= $livro->autor ?></p>
                             </div>
 
                             <div class="inline-flex rounded-full border border-stone-700 px-3 py-1 text-xs font-semibold text-stone-300">
-                                Nota <?= $livro['avaliacao'] ?> - <?= $livro['num_avaliacoes'] ?> avaliacoes
+                                Nota <?= $livro->avaliacao ?> - <?= $livro->num_avaliacoes ?> avaliacoes
                             </div>
                         </div>
                     </div>
 
                     <p class="mt-4 text-sm leading-6 text-stone-400">
-                        <?= $livro['descricao'] ?>
+                        <?= $livro->descricao ?>
                     </p>
                 </article>
             <?php endforeach; ?>

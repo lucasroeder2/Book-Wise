@@ -1,14 +1,9 @@
 <?php 
-require 'dados.php';
-
-$view = "index";
-if($uri = str_replace('/', '', $_SERVER['REQUEST_URI'])) {
-    $view = $uri;
-}
+require 'functions.php';
+require 'models/livro.php';
+require 'database.php';
+require 'routes.php';
 
 
-
-
-require 'views/template/app.php';
 
 
